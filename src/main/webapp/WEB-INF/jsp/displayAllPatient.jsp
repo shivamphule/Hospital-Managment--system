@@ -8,7 +8,7 @@ pageEncoding="UTF-8"%>
 <head>
 
 <meta charset="UTF-8">
-<title>Patient Details</title>
+<title>Patient Details All </title>
 
 
 <link rel="stylesheet"
