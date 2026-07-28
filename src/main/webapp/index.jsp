@@ -34,7 +34,7 @@ body{
 .navbar{
 
     background:linear-gradient(90deg,#0062E6,#33AEFF);
-    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    box-shadow:0 5px 15px rgba(1,0,0,0.2);
 
 }
 
